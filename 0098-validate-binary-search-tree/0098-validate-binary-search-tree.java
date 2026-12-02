@@ -14,19 +14,22 @@
  * }
  */
 class Solution {
+    TreeNode prev = null;
     public boolean isValidBST(TreeNode root) {
-       return  solve(root, Long.MIN_VALUE , Long.MAX_VALUE);
-        
-    }
-    public boolean solve(TreeNode root , long min , long max){
-        if(root== null){
+        // left -> root-> right
+        if(root==null){
             return true;
         }
-
-        if(root.val<=min || root.val>=max){
+        if(!isValidBST(root.left)){
             return false;
         }
-          return   solve(root.left , min , root.val) && solve(root.right , root.val , max); 
-        
+        if(prev!=null && root.val <= prev.val){
+            return false;
+        }
+        prev = root;
+        if(!isValidBST(root.right)){
+            return false;
+        }
+        return true;
     }
 }
