@@ -15,7 +15,7 @@
  */
 class Solution {
     public TreeNode bstFromPreorder(int[] preorder) {
-        // left->root->right
+       
         int[] idx = {0};
         return solve(preorder, idx,  Long.MAX_VALUE );
         
