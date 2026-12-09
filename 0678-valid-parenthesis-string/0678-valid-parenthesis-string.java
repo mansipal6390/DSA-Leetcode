@@ -13,7 +13,7 @@ class Solution {
                 low--;
                 high--;
             } 
-            else { // '*'
+            else { 
                 low--;
                 high++;
             }
