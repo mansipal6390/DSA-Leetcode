@@ -772,6 +772,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/mansipal6390/DSA-Leetcode/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/mansipal6390/DSA-Leetcode/tree/master/0785-is-graph-bipartite) |
 | [0997-find-the-town-judge](https://github.com/mansipal6390/DSA-Leetcode/tree/master/0997-find-the-town-judge) |
+| [1791-find-center-of-star-graph](https://github.com/mansipal6390/DSA-Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/mansipal6390/DSA-Leetcode/tree/master/3310-remove-methods-from-project) |
 ## Minimax
 |  |
